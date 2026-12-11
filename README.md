@@ -16,16 +16,16 @@ The central finding is that house-price growth alone is not the key signal. Cris
 
 The research currently includes:
 
-- country and year fixed-effects crisis regressions;
-- housing × credit interaction models;
-- mortgage vs business-credit decompositions;
-- historical-regime heterogeneity;
-- leave-one-country-out robustness;
-- wild-cluster bootstrap inference;
-- economic-magnitude and marginal-effect analysis;
-- local-projection follow-up outcomes;
-- leakage-safe pseudo-real-time crisis forecasting;
-- GAM, Elastic Net, Random Forest, and XGBoost benchmarks;
+- country and year fixed-effects crisis regressions
+- housing × credit interaction models
+- mortgage vs business-credit decompositions
+- historical-regime heterogeneity
+- leave-one-country-out robustness
+- wild-cluster bootstrap inference
+- economic-magnitude and marginal-effect analysis
+- local-projection follow-up outcomes
+- leakage-safe pseudo-real-time crisis forecasting
+- GAM, Elastic Net, Random Forest, and XGBoost benchmarks
 - probability calibration and failure audits.
 
 ## Pseudo-real-time benchmark
